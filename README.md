@@ -6,6 +6,7 @@
 
 📍 Chiquinquirá, Boyacá, Colombia
 
+[![Portafolio](https://img.shields.io/badge/Portafolio-Servicios-F0B90B?style=for-the-badge&logo=googlechrome&logoColor=black)](https://jgoncor-portafolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseduvangonzalez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseduvangonzalez/)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F0B90B&center=true&vCenter=true&width=650&lines=Automatizo+ventas+y+operaciones+con+IA;SaaS+con+Next.js+%2B+Supabase+en+producci%C3%B3n;Agentes+de+WhatsApp+que+califican+leads;Smart+contracts+en+BNB+Smart+Chain" alt="Automatizo ventas y operaciones con IA" />
@@ -33,6 +34,8 @@ Construyo sistemas que **venden y operan solos**: automatizaciones con IA, CRMs 
 | 🌐 | **Desarrollo web** | Next.js + Supabase + Vercel · WordPress y WooCommerce · tiendas online |
 | ⛓️ | **Web3** | Smart contracts en Solidity · dApps en BNB Smart Chain · pagos en USDT · Chainlink VRF |
 | 🖥️ | **Infraestructura** | Servidores VPS, DNS, dominios, correo transaccional y hosting |
+
+👉 **Servicios y casos en mi [portafolio](https://jgoncor-portafolio.vercel.app).**
 
 ---
 
@@ -107,6 +110,6 @@ Detalle completo en [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/).
 ### Hablemos
 
 ¿Tienes un proceso manual que te quita horas o un proyecto que necesitas llevar a producción?
-**Escríbeme por [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/) y lo conversamos.**
+**Escríbeme por [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/) o revisa mi [portafolio](https://jgoncor-portafolio.vercel.app).**
 
 </div>
