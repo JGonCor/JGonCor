@@ -2,53 +2,65 @@
 
 # José Duván González Cortés
 
-### Ingeniero de Sistemas · Automatización con IA · Web y funnels que venden · Web3 en BNB Chain
+### Construyo sistemas que venden y trabajan solos.
 
-📍 Chiquinquirá, Boyacá, Colombia
+Sitios web, embudos con CRM, automatizaciones con IA y productos SaaS para negocios que quieren más clientes y menos trabajo manual.
+**Un solo responsable, del diagnóstico al despliegue.**
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-Servicios-F0B90B?style=for-the-badge&logo=googlechrome&logoColor=black)](https://jgoncor-portafolio.vercel.app)
+📍 Ingeniero de Sistemas · Chiquinquirá, Boyacá, Colombia
+
+[![Portafolio](https://img.shields.io/badge/Portafolio-jgoncor--portafolio.vercel.app-F0B90B?style=for-the-badge&logo=vercel&logoColor=black)](https://jgoncor-portafolio.vercel.app)
+[![Cotizar](https://img.shields.io/badge/Cotizar-por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://jgoncor-portafolio.vercel.app/#contacto)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseduvangonzalez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseduvangonzalez/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F0B90B&center=true&vCenter=true&width=650&lines=Automatizo+ventas+y+operaciones+con+IA;SaaS+con+Next.js+%2B+Supabase+en+producci%C3%B3n;Agentes+de+WhatsApp+que+califican+leads;Smart+contracts+en+BNB+Smart+Chain" alt="Automatizo ventas y operaciones con IA" />
+**11 sitios y productos en producción · En blockchain desde 2018 · Web, CRM e IA con un solo responsable**
 
 </div>
 
 ---
 
-## Sobre mí
+## Lo que puedo construir para tu negocio
 
-Construyo sistemas que **venden y operan solos**: automatizaciones con IA, CRMs bien configurados, sitios que convierten y productos SaaS y Web3 en producción.
+Cada servicio se contrata por separado o como un sistema completo: la web, el embudo y la automatización trabajando juntos.
 
-- 🧠 Ingeniero de Sistemas, **+3 años** en soluciones digitales y **+7 años en blockchain** (desde 2018).
-- 💼 Gestor Digital en **KRIYA Gestor de Liquidez**: CRM, funnels, campañas multicanal e infraestructura.
-- 🚀 Creador de **Nexus**: lotería on-chain, swap descentralizado y un SaaS de alertas de licitaciones públicas.
+| | Servicio | Qué incluye |
+|---|---|---|
+| 🌐 | **Sitios web y tiendas online** | Landing pages, sitios corporativos, WordPress/WooCommerce y dropshipping. Rápidos, adaptados a celular y listos para Google |
+| 📈 | **Embudos de venta y CRM** | GoHighLevel y campañas por email, SMS y WhatsApp para captar, nutrir y cerrar clientes |
+| 🤖 | **Automatización e IA** | Flujos en n8n, Make y Zapier. Chatbots y agentes de WhatsApp que responden, califican y hacen seguimiento |
+| 🧩 | **Productos SaaS a medida** | Next.js, Supabase y Vercel: registro de usuarios, paneles, pagos y correos automáticos |
+| ⛓️ | **Web3 y blockchain** | Smart contracts en Solidity sobre BNB Smart Chain, dApps conectadas a wallets y pagos en USDT |
+| 🖥️ | **Infraestructura** | Servidores VPS, dominios, DNS, correo corporativo y hosting. Configurado, seguro y documentado |
 
 ---
 
-## Lo que hago
+## Productos propios en producción
 
-| | Área | Qué entrego |
-|---|---|---|
-| 🤖 | **Automatización e IA** | Flujos en n8n, Make y Zapier · agentes y chatbots de WhatsApp que atienden, califican y hacen seguimiento |
-| 📈 | **CRM y marketing** | GoHighLevel y LeadConnector · email, SMS y WhatsApp · landing pages y funnels · Meta Ads |
-| 🌐 | **Desarrollo web** | Next.js + Supabase + Vercel · WordPress y WooCommerce · tiendas online |
-| ⛓️ | **Web3** | Smart contracts en Solidity · dApps en BNB Smart Chain · pagos en USDT · Chainlink VRF |
-| 🖥️ | **Infraestructura** | Servidores VPS, DNS, dominios, correo transaccional y hosting |
+| Producto | Problema → solución | Stack | Enlaces |
+|---|---|---|---|
+| 📑 **Nexus Licitaciones** | Las empresas pierden horas buscando procesos en SECOP II → lee los datos abiertos cada 2 h, filtra por sector, región y monto, y envía un resumen a las 7 a.m. | Next.js · Supabase · Edge Functions · Resend | [Sitio](https://licitaciones.nexuslottery.site) · [Código](https://github.com/JGonCor/licitaciones) |
+| 🎰 **Nexus Lottery** | Nadie puede verificar el sorteo de una lotería tradicional → lotería 100 % on-chain en BSC, contratos verificados y aleatoriedad con Chainlink VRF v2.5 | Solidity · Hardhat · Chainlink VRF · React · The Graph | [App](https://nexuslottery.site) · [Docs](https://info.nexuslottery.site) · [Código](https://github.com/JGonCor/lottery-platform) |
+| 🔁 **Nexus Swap** | Conseguir el mejor precio entre decenas de DEX → compara PancakeSwap, Uniswap, Thena y más vía KyberSwap, sin custodia y con comisión en la misma transacción | React 19 · TypeScript · wagmi/viem | [Sitio](https://swap.nexuslottery.site) · [Código](https://github.com/JGonCor/nexus-swap) |
+| 📺 **Sumercé TV** | Canal de TV regional sin presencia digital para vender pauta → sitio con señal en vivo, catálogo y formulario que lleva visitas a WhatsApp | Vercel · Supabase · SEO local | [Sitio](https://www.sumercetv.com) |
+| 📊 **Mini CRM** | Dashboard comercial listo para usar: clientes, pipeline, tasa de conversión y un semáforo de oportunidades. Producto digital en Hotmart | — | — |
 
-👉 **Servicios y casos en mi [portafolio](https://jgoncor-portafolio.vercel.app).**
+### Sitios y embudos para marcas
+
+- [**Herencia del Campo**](https://herenciadelcampo.com.co) · tienda de productos campesinos con pedidos por WhatsApp y canal mayorista
+- [**Tienda PNIT Técnica Solarte**](https://tienda.pnitecnicasolarte.com) · tienda de libros, cursos y eventos con cuenta de cliente
+- [**Hacer que sí se pueda 2027**](https://prosperidad.pnitecnicasolarte.com) · venta de evento virtual con pago en línea y hora local automática
+- [**Conexión al Cielo**](https://cac.pnitecnicasolarte.com) · landing de evento presencial con promoción 2x1 y enlaces de pago
+- [**Manejo del dolor**](https://dolor.pnitecnicasolarte.com) · página de venta de curso online con testimonios en video
+- [**Open Minded You**](https://openmindedyou.com) · plataforma de cursos con catálogo y contacto por WhatsApp
 
 ---
 
-## Proyectos destacados
+## Cómo trabajo
 
-| Proyecto | Qué resuelve | Stack |
-|---|---|---|
-| 📑 [**Nexus Licitaciones**](https://github.com/JGonCor/licitaciones) | SaaS en producción: alertas diarias por correo de procesos abiertos en SECOP II, filtradas según el perfil de cada empresa. Ingesta automática cada 2 h. | Next.js 16 · Supabase (Edge Functions, RLS, pg_cron) · Resend · Vercel |
-| 🎰 [**Nexus Lottery**](https://github.com/JGonCor/lottery-platform) | Lotería descentralizada en BSC: tickets en USDT, sorteos automáticos con aleatoriedad verificable y premios pagados por el contrato. | Solidity · Chainlink VRF v2.5 · React · TypeScript |
-| 🔁 [**Nexus Swap**](https://github.com/JGonCor/nexus-swap) | Swap sin custodia que busca el mejor precio entre decenas de DEX y cobra la comisión dentro de la misma transacción. | React 19 · Vite · wagmi/viem · KyberSwap API · Vitest |
-| 📘 [**Nexus Docs**](https://github.com/JGonCor/info.nexuslottery) | Documentación oficial de Nexus Lottery: reglas, contratos verificados y archivos para agentes de IA (`llms.txt`). | TypeScript · Vercel |
-
-**Otros trabajos (privados o para clientes):** Mini CRM comercial vendido en Hotmart · directorio digital de Chiquinquirá (Next.js + Supabase) · tienda WooCommerce de Herencia del Campo · sitio de Sumercé TV.
+**01 Diagnóstico** → una llamada corta para entender tu negocio y el resultado que buscas.
+**02 Propuesta** → alcance, tiempos y costo por escrito antes de empezar.
+**03 Construcción** → avances que puedes ver y probar durante el proyecto.
+**04 Entrega y soporte** → publicación, accesos a tu nombre, guía de uso y acompañamiento.
 
 ---
 
@@ -56,60 +68,44 @@ Construyo sistemas que **venden y operan solos**: automatizaciones con IA, CRMs 
 
 <div align="center">
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
-![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1A73E8?style=flat-square&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_Bots-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-74AA9C?style=flat-square&logo=openai&logoColor=white)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![BNB Chain](https://img.shields.io/badge/BNB_Smart_Chain-F0B90B?style=flat-square&logo=bnbchain&logoColor=black)
-![Chainlink](https://img.shields.io/badge/Chainlink_VRF-375BD2?style=flat-square&logo=chainlink&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1A73E8?style=flat-square&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-74AA9C?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Meta Ads](https://img.shields.io/badge/Meta_Ads-0866FF?style=flat-square&logo=meta&logoColor=white)
-![Linux](https://img.shields.io/badge/VPS_%26_Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/DNS_%26_Hosting-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![BNB Chain](https://img.shields.io/badge/BNB_Chain-F0B90B?style=flat-square&logo=bnbchain&logoColor=black)
+![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=flat-square&logo=chainlink&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 </div>
 
 ---
 
-## Trayectoria
+## Sobre mí
 
-- **Gestor Digital & Marketing Assistant** · KRIYA Gestor de Liquidez · _may 2025 – hoy_
-- **Marketing y desarrollo web** · MyM Tecnología de Punta · _dic 2023 – abr 2024_
-- **Ingeniería de Sistemas** · UNISANGIL · _2018 – 2022_
-
-Detalle completo en [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/).
-
----
-
-## Estadísticas
+Ingeniero de Sistemas (UNISANGIL) en Chiquinquirá, Boyacá. Combino desarrollo, marketing y automatización: construyo el producto y también el sistema que le trae clientes. Trabajo en blockchain desde 2018 y en remoto con clientes de Colombia y Latinoamérica.
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=JGonCor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JGonCor&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 
-</div>
+### ¿Tienes un proyecto? Hablemos.
 
----
-
-<div align="center">
-
-### Hablemos
-
-¿Tienes un proceso manual que te quita horas o un proyecto que necesitas llevar a producción?
-**Escríbeme por [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/) o revisa mi [portafolio](https://jgoncor-portafolio.vercel.app).**
+[**Cotiza por WhatsApp en mi portafolio**](https://jgoncor-portafolio.vercel.app/#contacto) · [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/)
 
 </div>
