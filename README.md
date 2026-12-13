@@ -13,7 +13,7 @@ Sitios web, embudos con CRM, automatizaciones con IA y productos SaaS para negoc
 [![Cotizar](https://img.shields.io/badge/Cotizar-por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://jgoncor-portafolio.vercel.app/#contacto)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseduvangonzalez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseduvangonzalez/)
 
-**11 sitios y productos en producción · En blockchain desde 2018 · Web, CRM e IA con un solo responsable**
+**14 sitios y productos construidos · En blockchain desde 2018 · Web, CRM e IA con un solo responsable**
 
 </div>
 
@@ -43,6 +43,7 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 | 🔁 **Nexus Swap** | Conseguir el mejor precio entre decenas de DEX → compara PancakeSwap, Uniswap, Thena y más vía KyberSwap, sin custodia y con comisión en la misma transacción | React 19 · TypeScript · wagmi/viem | [Sitio](https://swap.nexuslottery.site) · [Código](https://github.com/JGonCor/nexus-swap) |
 | 📺 **Sumercé TV** | Canal de TV regional sin presencia digital para vender pauta → sitio con señal en vivo, catálogo y formulario que lleva visitas a WhatsApp | Vercel · Supabase · SEO local | [Sitio](https://www.sumercetv.com) |
 | 📊 **Mini CRM** | Dashboard comercial listo para usar: clientes, pipeline, tasa de conversión y un semáforo de oportunidades. Producto digital en Hotmart | — | — |
+| 💬 **Chatbot IA** | Atender ventas por WhatsApp sin perder clientes → asistente con IA que responde solo con el catálogo del negocio, por WhatsApp (QR, API oficial o coexistencia), widget web y WordPress, con panel para que el equipo tome el control | Node.js · TypeScript · WhatsApp Cloud API · Docker | [Código](https://github.com/JGonCor/chatbot-ia) |
 
 ### Sitios y embudos para marcas
 
@@ -52,6 +53,8 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 - [**Conexión al Cielo**](https://cac.pnitecnicasolarte.com) · landing de evento presencial con promoción 2x1 y enlaces de pago
 - [**Manejo del dolor**](https://dolor.pnitecnicasolarte.com) · página de venta de curso online con testimonios en video
 - [**Open Minded You**](https://openmindedyou.com) · plataforma de cursos con catálogo y contacto por WhatsApp
+- **Majestic Barber** · sitio y sistema de reservas para barbería con panel de agenda, equipo y métricas · [código](https://github.com/JGonCor/majestic-barber) · en línea próximamente
+- **Nelson Gonzalez Tattoo** · landing que lleva cada visita a WhatsApp, con panel visual de edición · [código](https://github.com/JGonCor/nelson_gonzalez_tatoo) · en línea próximamente
 
 ---
 
@@ -90,6 +93,8 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 ![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=flat-square&logo=chainlink&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 
