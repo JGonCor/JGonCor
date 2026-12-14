@@ -13,7 +13,7 @@ Sitios web, embudos con CRM, automatizaciones con IA y productos SaaS para negoc
 [![Cotizar](https://img.shields.io/badge/Cotizar-por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://jgoncor-portafolio.vercel.app/#contacto)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseduvangonzalez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseduvangonzalez/)
 
-**14 sitios y productos construidos · En blockchain desde 2018 · Web, CRM e IA con un solo responsable**
+**15 sitios y productos construidos · En blockchain desde 2018 · Web, CRM e IA con un solo responsable**
 
 </div>
 
@@ -54,6 +54,7 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 - [**Manejo del dolor**](https://dolor.pnitecnicasolarte.com) · página de venta de curso online con testimonios en video
 - [**Open Minded You**](https://openmindedyou.com) · plataforma de cursos con catálogo y contacto por WhatsApp
 - **Majestic Barber** · sitio y sistema de reservas para barbería con panel de agenda, equipo y métricas · [código](https://github.com/JGonCor/majestic-barber) · en línea próximamente
+- **Calvo ART Tattoo** · sitio embudo con cotizador por pasos (estilo, zona, tamaño y presupuesto) que lleva cada lead a WhatsApp, con panel visual de edición · en línea próximamente
 - **Nelson Gonzalez Tattoo** · landing que lleva cada visita a WhatsApp, con panel visual de edición · [código](https://github.com/JGonCor/nelson_gonzalez_tatoo) · en línea próximamente
 
 ---
