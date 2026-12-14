@@ -55,7 +55,7 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 - [**Open Minded You**](https://openmindedyou.com) · plataforma de cursos con catálogo y contacto por WhatsApp
 - **Majestic Barber** · sitio y sistema de reservas para barbería con panel de agenda, equipo y métricas · [código](https://github.com/JGonCor/majestic-barber) · en línea próximamente
 - **Calvo ART Tattoo** · sitio embudo con cotizador por pasos (estilo, zona, tamaño y presupuesto) que lleva cada lead a WhatsApp, con panel visual de edición · en línea próximamente
-- **Nelson Gonzalez Tattoo** · landing que lleva cada visita a WhatsApp, con panel visual de edición · [código](https://github.com/JGonCor/nelson_gonzalez_tatoo) · en línea próximamente
+- [**Nelson Gonzalez Tattoo**](https://nelson-gonzalez-tatoo.vercel.app) · landing que lleva cada visita a WhatsApp, con panel visual de edición · [código](https://github.com/JGonCor/nelson_gonzalez_tatoo)
 
 ---
 
