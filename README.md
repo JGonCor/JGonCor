@@ -107,23 +107,16 @@ _Diciembre de 2026_
 
 ## Lo que puedo construir para tu negocio
 
-Cada servicio se contrata por separado o como un sistema completo: la web, el embudo y la automatización trabajando juntos.
+| Servicio | Qué incluye |
+|---|---|
+| **Sitios web y tiendas online** | Landing pages, sitios corporativos, WordPress, WooCommerce y dropshipping |
+| **Embudos de venta y CRM** | GoHighLevel y campañas por email, SMS y WhatsApp |
+| **Automatización e IA** | Flujos en n8n, Make y Zapier. Chatbots y agentes de WhatsApp |
+| **Productos SaaS a medida** | Registro de usuarios, paneles, pagos y correos automáticos |
+| **Web3 y blockchain** | Smart contracts en Solidity, dApps y pagos en USDT |
+| **Infraestructura** | Servidores VPS, dominios, DNS, correo corporativo y hosting |
 
-| | Servicio | Qué incluye |
-|---|---|---|
-| 🌐 | **Sitios web y tiendas online** | Landing pages, sitios corporativos, WordPress/WooCommerce y dropshipping. Rápidos, adaptados a celular y listos para Google |
-| 📈 | **Embudos de venta y CRM** | GoHighLevel y campañas por email, SMS y WhatsApp para captar, nutrir y cerrar clientes |
-| 🤖 | **Automatización e IA** | Flujos en n8n, Make y Zapier. Chatbots y agentes de WhatsApp que responden, califican y hacen seguimiento |
-| 🧩 | **Productos SaaS a medida** | Next.js, Supabase y Vercel: registro de usuarios, paneles, pagos y correos automáticos |
-| ⛓️ | **Web3 y blockchain** | Smart contracts en Solidity sobre BNB Smart Chain, dApps conectadas a wallets y pagos en USDT |
-| 🖥️ | **Infraestructura** | Servidores VPS, dominios, DNS, correo corporativo y hosting. Configurado, seguro y documentado |
-
-## Cómo trabajo
-
-**01 Diagnóstico** → una llamada corta para entender tu negocio y el resultado que buscas.
-**02 Propuesta** → alcance, tiempos y costo por escrito antes de empezar.
-**03 Construcción** → avances que puedes ver y probar durante el proyecto.
-**04 Entrega y soporte** → publicación, accesos a tu nombre, guía de uso y acompañamiento.
+**Así trabajo:** una llamada de diagnóstico, una propuesta por escrito con alcance, tiempos y costo, avances que puedes probar, y una entrega con accesos a tu nombre y acompañamiento.
 
 ## Stack
 
