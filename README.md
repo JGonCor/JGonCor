@@ -12,6 +12,14 @@ Soy **Ingeniero de Sistemas** en Chiquinquirá, Boyacá (Colombia). Hago sitios 
 
 **15 sitios y productos construidos. En blockchain desde 2018. Socio de Sumercé TV y creador de Nexus.**
 
+## En qué trabajo ahora
+
+_Diciembre de 2026_
+
+- **Sumercé TV:** nuevo panel de administración con vista previa y reproductor de la señal en vivo.
+- **Chatbot IA:** responde con notas de voz, lee PDF, Word y Excel, y vincula WhatsApp con un código, sin abrir un navegador.
+- **Nexus Licitaciones:** segundo envío a las 2 p.&nbsp;m. con lo que cierra en menos de 24 horas, y avisos antes de que venza la prueba o el plan.
+
 ## Lo que puedo construir para tu negocio
 
 Cada servicio se contrata por separado o como un sistema completo: la web, el embudo y la automatización trabajando juntos.
