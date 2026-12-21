@@ -96,6 +96,15 @@ _Diciembre de 2026_
   </tr>
 </table>
 
+## Cómo cuido lo que construyo
+
+| Lo que evito | Cómo lo resuelvo | Dónde verlo |
+|---|---|---|
+| Dos citas a la misma hora | PostgreSQL rechaza las reservas que se cruzan, aunque lleguen a la vez | [majestic-barber](https://github.com/JGonCor/majestic-barber/tree/main/supabase/migrations) |
+| Un bot que se deja manipular | Filtra cada mensaje, detecta intentos de cambiar sus instrucciones y se limita al catálogo | [chatbot-ia](https://github.com/JGonCor/chatbot-ia/blob/main/src/bot/guardrails.ts) |
+| Permisos de más sobre una wallet | Solo acepta contratos autorizados y aprueba el monto exacto de cada swap | [nexus-swap](https://github.com/JGonCor/nexus-swap/tree/main/src/lib) |
+| Datos a la vista de quien no debe | Permisos por fila (RLS), probados contra las migraciones reales | [sumercetv](https://github.com/sumercetv/sumercetv/tree/main/tests) |
+
 ## Lo que puedo construir para tu negocio
 
 Cada servicio se contrata por separado o como un sistema completo: la web, el embudo y la automatización trabajando juntos.
