@@ -20,6 +20,62 @@ _Diciembre de 2026_
 - **Chatbot IA:** responde con notas de voz, lee PDF, Word y Excel, y vincula WhatsApp con un código, sin abrir un navegador.
 - **Nexus Licitaciones:** segundo envío a las 2 p.&nbsp;m. con lo que cierra en menos de 24 horas, y avisos antes de que venza la prueba o el plan.
 
+## Productos propios
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://licitaciones.nexuslottery.site"><img src="assets/proyectos/licitaciones.webp" alt="Página de inicio de Nexus Licitaciones" width="100%"></a>
+      <h3>Nexus Licitaciones</h3>
+      <p>Lee SECOP II cada 2 horas, filtra por sector, región y monto, y envía las oportunidades por correo a las 7 a.&nbsp;m.</p>
+      <p><sub>Next.js · Supabase · Edge Functions · Resend · Wompi</sub></p>
+      <p><a href="https://licitaciones.nexuslottery.site"><b>Sitio</b></a> · <a href="https://github.com/JGonCor/licitaciones">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JGonCor/chatbot-ia"><img src="assets/proyectos/chatbot-ia.webp" alt="Panel de administración de Chatbot IA" width="100%"></a>
+      <h3>Chatbot IA</h3>
+      <p>Asistente de ventas para WhatsApp, web y WordPress. Responde solo con el catálogo del negocio y el equipo puede tomar el control.</p>
+      <p><sub>Node.js · TypeScript · WhatsApp Cloud API · Docker</sub></p>
+      <p><a href="https://github.com/JGonCor/chatbot-ia"><b>Código</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.sumercetv.com"><img src="assets/proyectos/sumercetv.webp" alt="Página de inicio de Sumercé TV" width="100%"></a>
+      <h3>Sumercé TV</h3>
+      <p>Canal regional del que soy socio. Hice el sitio: señal en vivo, catálogo de pauta y servicios, panel propio y solicitudes por WhatsApp.</p>
+      <p><sub>Next.js · TypeScript · Tailwind CSS · Supabase</sub></p>
+      <p><a href="https://www.sumercetv.com"><b>Sitio</b></a> · <a href="https://github.com/sumercetv/sumercetv">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nexuslottery.site"><img src="assets/proyectos/lottery.webp" alt="Documentación de Nexus Lottery" width="100%"></a>
+      <h3>Nexus Lottery</h3>
+      <p>Lotería 100&nbsp;% on-chain en BNB Smart Chain: contratos verificados, pagos en USDT y sorteos que cualquiera puede comprobar.</p>
+      <p><sub>Solidity · Hardhat · Chainlink VRF v2.5 · React · The Graph</sub></p>
+      <p><a href="https://nexuslottery.site"><b>App</b></a> · <a href="https://info.nexuslottery.site">Documentación</a> · <a href="https://github.com/JGonCor/lottery-platform">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://swap.nexuslottery.site"><img src="assets/proyectos/swap.webp" alt="Interfaz de Nexus Swap" width="100%"></a>
+      <h3>Nexus Swap</h3>
+      <p>Busca el mejor precio entre PancakeSwap, Uniswap, Thena y más. Sin custodia: el usuario firma todo desde su wallet.</p>
+      <p><sub>React 19 · TypeScript · wagmi/viem · KyberSwap</sub></p>
+      <p><a href="https://swap.nexuslottery.site"><b>Sitio</b></a> · <a href="https://github.com/JGonCor/nexus-swap">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Mini CRM</h3>
+      <p>Dashboard comercial listo para usar, a la venta en Hotmart. Incluye:</p>
+      <ul>
+        <li>Clientes y pipeline de ventas</li>
+        <li>Tasa de conversión</li>
+        <li>Semáforo de oportunidades</li>
+      </ul>
+      <p><a href="https://go.hotmart.com/I107662311U"><b>Ver en Hotmart</b></a></p>
+    </td>
+  </tr>
+</table>
+
 ## Lo que puedo construir para tu negocio
 
 Cada servicio se contrata por separado o como un sistema completo: la web, el embudo y la automatización trabajando juntos.
@@ -32,17 +88,6 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 | 🧩 | **Productos SaaS a medida** | Next.js, Supabase y Vercel: registro de usuarios, paneles, pagos y correos automáticos |
 | ⛓️ | **Web3 y blockchain** | Smart contracts en Solidity sobre BNB Smart Chain, dApps conectadas a wallets y pagos en USDT |
 | 🖥️ | **Infraestructura** | Servidores VPS, dominios, DNS, correo corporativo y hosting. Configurado, seguro y documentado |
-
-## Productos propios en producción
-
-| Producto | Problema → solución | Stack | Enlaces |
-|---|---|---|---|
-| 📑 **Nexus Licitaciones** | Las empresas pierden horas buscando procesos en SECOP II → lee los datos abiertos cada 2 h, filtra por sector, región y monto, y envía un resumen a las 7 a.m. | Next.js · Supabase · Edge Functions · Resend | [Sitio](https://licitaciones.nexuslottery.site) · [Código](https://github.com/JGonCor/licitaciones) |
-| 🎰 **Nexus Lottery** | Nadie puede verificar el sorteo de una lotería tradicional → lotería 100 % on-chain en BSC, contratos verificados y aleatoriedad con Chainlink VRF v2.5 | Solidity · Hardhat · Chainlink VRF · React · The Graph | [App](https://nexuslottery.site) · [Docs](https://info.nexuslottery.site) · [Código](https://github.com/JGonCor/lottery-platform) |
-| 🔁 **Nexus Swap** | Conseguir el mejor precio entre decenas de DEX → compara PancakeSwap, Uniswap, Thena y más vía KyberSwap, sin custodia y con comisión en la misma transacción | React 19 · TypeScript · wagmi/viem | [Sitio](https://swap.nexuslottery.site) · [Código](https://github.com/JGonCor/nexus-swap) |
-| 📺 **Sumercé TV** | Canal regional del que soy socio, que necesitaba vender su pauta y sus servicios en internet → diseñé y desarrollé el sitio: señal en vivo, catálogo de pauta en TV, marketing digital y producción audiovisual, y un formulario que lleva cada visita a WhatsApp | Vercel · Supabase · SEO local | [Sitio](https://www.sumercetv.com) · [Código](https://github.com/sumercetv/sumercetv) |
-| 📊 **Mini CRM** | Dashboard comercial listo para usar: clientes, pipeline, tasa de conversión y un semáforo de oportunidades. Producto digital en Hotmart | — | [Hotmart](https://go.hotmart.com/I107662311U) |
-| 💬 **Chatbot IA** | Atender ventas por WhatsApp sin perder clientes → asistente con IA que responde solo con el catálogo del negocio, por WhatsApp (QR, API oficial o coexistencia), widget web y WordPress, con panel para que el equipo tome el control | Node.js · TypeScript · WhatsApp Cloud API · Docker | [Panel](https://jgoncor-portafolio.vercel.app/assets/casos/chatbot-ia.webp) · [Código](https://github.com/JGonCor/chatbot-ia) |
 
 ### Sitios y embudos para marcas
 
