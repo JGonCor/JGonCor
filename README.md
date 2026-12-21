@@ -120,34 +120,14 @@ _Diciembre de 2026_
 
 ## Stack
 
-<div align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
-
-![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1A73E8?style=flat-square&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-74AA9C?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-0866FF?style=flat-square&logo=meta&logoColor=white)
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![BNB Chain](https://img.shields.io/badge/BNB_Chain-F0B90B?style=flat-square&logo=bnbchain&logoColor=black)
-![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=flat-square&logo=chainlink&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</div>
+| Área | Tecnologías |
+|---|---|
+| **Web y producto** | ![Next.js](https://img.shields.io/badge/Next.js-0B0D12?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0B0D12?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-0B0D12?style=flat-square&logo=typescript&logoColor=3178C6) ![Node.js](https://img.shields.io/badge/Node.js-0B0D12?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Astro](https://img.shields.io/badge/Astro-0B0D12?style=flat-square&logo=astro&logoColor=BC52EE) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B0D12?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![WordPress](https://img.shields.io/badge/WordPress-0B0D12?style=flat-square&logo=wordpress&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-0B0D12?style=flat-square&logo=woocommerce&logoColor=96588A) |
+| **Datos** | ![Supabase](https://img.shields.io/badge/Supabase-0B0D12?style=flat-square&logo=supabase&logoColor=3FCF8E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0D12?style=flat-square&logo=postgresql&logoColor=4169E1) ![SQLite](https://img.shields.io/badge/SQLite-0B0D12?style=flat-square&logo=sqlite&logoColor=white) |
+| **Embudos y CRM** | ![GoHighLevel](https://img.shields.io/badge/GoHighLevel-0B0D12?style=flat-square) ![WhatsApp](https://img.shields.io/badge/WhatsApp-0B0D12?style=flat-square&logo=whatsapp&logoColor=25D366) ![Meta Ads](https://img.shields.io/badge/Meta_Ads-0B0D12?style=flat-square&logo=meta&logoColor=0866FF) |
+| **IA y automatización** | ![n8n](https://img.shields.io/badge/n8n-0B0D12?style=flat-square&logo=n8n&logoColor=EA4B71) ![Make](https://img.shields.io/badge/Make-0B0D12?style=flat-square&logo=make&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-0B0D12?style=flat-square&logo=zapier&logoColor=FF4F00) ![OpenAI](https://img.shields.io/badge/OpenAI-0B0D12?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-0B0D12?style=flat-square&logo=claude&logoColor=D97757) ![Gemini](https://img.shields.io/badge/Gemini-0B0D12?style=flat-square&logo=googlegemini&logoColor=8E75B2) |
+| **Web3** | ![Solidity](https://img.shields.io/badge/Solidity-0B0D12?style=flat-square&logo=solidity&logoColor=white) ![BNB Chain](https://img.shields.io/badge/BNB_Chain-0B0D12?style=flat-square&logo=bnbchain&logoColor=F0B90B) ![Chainlink](https://img.shields.io/badge/Chainlink-0B0D12?style=flat-square&logo=chainlink&logoColor=375BD2) |
+| **Infraestructura** | ![Vercel](https://img.shields.io/badge/Vercel-0B0D12?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0B0D12?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0B0D12?style=flat-square&logo=linux&logoColor=FCC624) ![Cloudflare](https://img.shields.io/badge/Cloudflare-0B0D12?style=flat-square&logo=cloudflare&logoColor=F38020) |
 
 ## Sobre mí
 
