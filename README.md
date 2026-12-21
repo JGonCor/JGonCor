@@ -1,23 +1,16 @@
+<a href="https://jgoncor-portafolio.vercel.app"><img src="assets/banner.webp" alt="José Duván González Cortés. Construyo sistemas que venden y trabajan solos." width="100%"></a>
+
 <div align="center">
 
-# José Duván González Cortés
-
-### Construyo sistemas que venden y trabajan solos.
-
-Sitios web, embudos con CRM, automatizaciones con IA y productos SaaS para negocios que quieren más clientes y menos trabajo manual.
-**Un solo responsable, del diagnóstico al despliegue.**
-
-📍 Ingeniero de Sistemas · Chiquinquirá, Boyacá, Colombia
-
-[![Portafolio](https://img.shields.io/badge/Portafolio-jgoncor--portafolio.vercel.app-F0B90B?style=for-the-badge&logo=vercel&logoColor=black)](https://jgoncor-portafolio.vercel.app)
-[![Cotizar](https://img.shields.io/badge/Cotizar-por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://jgoncor-portafolio.vercel.app/#contacto)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-joseduvangonzalez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseduvangonzalez/)
-
-**15 sitios y productos construidos · En blockchain desde 2018 · Web, CRM e IA con un solo responsable**
+[![Ver portafolio](https://img.shields.io/badge/Ver_portafolio-F0B90B?style=for-the-badge&logo=vercel&logoColor=0B0D12)](https://jgoncor-portafolio.vercel.app)
+[![Cotizar por WhatsApp](https://img.shields.io/badge/Cotizar_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=0B0D12)](https://jgoncor-portafolio.vercel.app/#contacto)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joseduvangonzalez/)
 
 </div>
 
----
+Soy **Ingeniero de Sistemas** en Chiquinquirá, Boyacá (Colombia). Hago sitios web, embudos con CRM, automatizaciones con IA y productos SaaS para negocios que quieren más clientes y menos trabajo manual. Un solo responsable, del diagnóstico al despliegue.
+
+**15 sitios y productos construidos. En blockchain desde 2018. Socio de Sumercé TV y creador de Nexus.**
 
 ## Lo que puedo construir para tu negocio
 
@@ -31,8 +24,6 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 | 🧩 | **Productos SaaS a medida** | Next.js, Supabase y Vercel: registro de usuarios, paneles, pagos y correos automáticos |
 | ⛓️ | **Web3 y blockchain** | Smart contracts en Solidity sobre BNB Smart Chain, dApps conectadas a wallets y pagos en USDT |
 | 🖥️ | **Infraestructura** | Servidores VPS, dominios, DNS, correo corporativo y hosting. Configurado, seguro y documentado |
-
----
 
 ## Productos propios en producción
 
@@ -57,16 +48,12 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 - **Calvo ART Tattoo** · sitio embudo con cotizador por pasos (estilo, zona, tamaño y presupuesto) que lleva cada lead a WhatsApp, con panel visual de edición · en línea próximamente
 - [**Nelson Gonzalez Tattoo**](https://nelson-gonzalez-tatoo.vercel.app) · landing que lleva cada visita a WhatsApp, con panel visual de edición · [código](https://github.com/JGonCor/nelson_gonzalez_tatoo)
 
----
-
 ## Cómo trabajo
 
 **01 Diagnóstico** → una llamada corta para entender tu negocio y el resultado que buscas.
 **02 Propuesta** → alcance, tiempos y costo por escrito antes de empezar.
 **03 Construcción** → avances que puedes ver y probar durante el proyecto.
 **04 Entrega y soporte** → publicación, accesos a tu nombre, guía de uso y acompañamiento.
-
----
 
 ## Stack
 
@@ -98,8 +85,6 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
-
----
 
 ## Sobre mí
 
