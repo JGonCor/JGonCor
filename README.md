@@ -129,17 +129,19 @@ _Diciembre de 2026_
 | **Web3** | ![Solidity](https://img.shields.io/badge/Solidity-0B0D12?style=flat-square&logo=solidity&logoColor=white) ![BNB Chain](https://img.shields.io/badge/BNB_Chain-0B0D12?style=flat-square&logo=bnbchain&logoColor=F0B90B) ![Chainlink](https://img.shields.io/badge/Chainlink-0B0D12?style=flat-square&logo=chainlink&logoColor=375BD2) |
 | **Infraestructura** | ![Vercel](https://img.shields.io/badge/Vercel-0B0D12?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0B0D12?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0B0D12?style=flat-square&logo=linux&logoColor=FCC624) ![Cloudflare](https://img.shields.io/badge/Cloudflare-0B0D12?style=flat-square&logo=cloudflare&logoColor=F38020) |
 
-## Sobre mí
+## Trayectoria
 
-Ingeniero de Sistemas (UNISANGIL) en Chiquinquirá, Boyacá. Combino desarrollo, marketing y automatización: construyo el producto y también el sistema que le trae clientes. Trabajo en blockchain desde 2018 y en remoto con clientes de Colombia y Latinoamérica.
+| Periodo | Experiencia y formación |
+|---|---|
+| may 2025 – hoy | **Gestor Digital & Marketing Assistant**, KRIYA Gestor de Liquidez SAS. CRM, embudos, campañas y servidores |
+| dic 2023 – abr 2024 | **Marketing y desarrollo web**, MyM Tecnología de Punta SAS. Meta Ads, soluciones a medida, hosting y dominios |
+| 2018 – 2022 | **Ingeniería de Sistemas**, UNISANGIL |
+| 2016 – 2017 | **Técnico en Asistencia Administrativa**, SENA |
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JGonCor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JGonCor&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
-
 ### ¿Tienes un proyecto? Hablemos.
 
-[**Cotiza por WhatsApp en mi portafolio**](https://jgoncor-portafolio.vercel.app/#contacto) · [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/)
+[**Cotiza por WhatsApp**](https://jgoncor-portafolio.vercel.app/#contacto) · [Portafolio](https://jgoncor-portafolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/joseduvangonzalez/)
 
 </div>
