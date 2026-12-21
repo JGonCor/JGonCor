@@ -76,6 +76,26 @@ _Diciembre de 2026_
   </tr>
 </table>
 
+## Sitios y embudos para marcas
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://herenciadelcampo.com.co"><img src="assets/proyectos/herencia.webp" alt="Tienda Herencia del Campo" width="100%"></a><br><b><a href="https://herenciadelcampo.com.co">Herencia del Campo</a></b><br><sub>Tienda con pedidos por WhatsApp y canal mayorista</sub></td>
+    <td width="33%" valign="top"><a href="https://nelson-gonzalez-tatoo.vercel.app"><img src="assets/proyectos/nelson-tattoo.webp" alt="Landing de Nelson Gonzalez Tattoo" width="100%"></a><br><b><a href="https://nelson-gonzalez-tatoo.vercel.app">Nelson Gonzalez Tattoo</a></b><br><sub>Landing hacia WhatsApp con panel visual · <a href="https://github.com/nelson01david/nelson_gonzalez_tatoo">Código</a></sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/JGonCor/majestic-barber"><img src="assets/proyectos/majestic-barber.webp" alt="Sitio de reservas de Majestic Barber" width="100%"></a><br><b><a href="https://github.com/JGonCor/majestic-barber">Majestic Barber</a></b><br><sub>Reservas y panel de agenda · En línea próximamente</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://prosperidad.pnitecnicasolarte.com"><img src="assets/proyectos/prosperidad.webp" alt="Landing de Hacer que sí se pueda 2027" width="100%"></a><br><b><a href="https://prosperidad.pnitecnicasolarte.com">Hacer que sí se pueda 2027</a></b><br><sub>Venta de evento virtual con pago en línea</sub></td>
+    <td width="33%" valign="top"><a href="https://tienda.pnitecnicasolarte.com"><img src="assets/proyectos/tienda.webp" alt="Tienda PNIT Técnica Solarte" width="100%"></a><br><b><a href="https://tienda.pnitecnicasolarte.com">Tienda PNIT Técnica Solarte</a></b><br><sub>Libros, cursos y eventos con cuenta de cliente</sub></td>
+    <td width="33%" valign="top"><a href="https://cac.pnitecnicasolarte.com"><img src="assets/proyectos/cac.webp" alt="Landing de Conexión al Cielo" width="100%"></a><br><b><a href="https://cac.pnitecnicasolarte.com">Conexión al Cielo</a></b><br><sub>Evento presencial con promoción 2x1</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://dolor.pnitecnicasolarte.com"><img src="assets/proyectos/dolor.webp" alt="Página de venta de Manejo del dolor" width="100%"></a><br><b><a href="https://dolor.pnitecnicasolarte.com">Manejo del dolor</a></b><br><sub>Venta de curso con testimonios en video</sub></td>
+    <td width="33%" valign="top"><a href="https://openmindedyou.com"><img src="assets/proyectos/openmindedyou.webp" alt="Sitio de cursos Open Minded You" width="100%"></a><br><b><a href="https://openmindedyou.com">Open Minded You</a></b><br><sub>Cursos en línea con contacto por WhatsApp</sub></td>
+    <td width="33%" valign="top"><a href="https://jgoncor-portafolio.vercel.app/#sitios"><img src="assets/proyectos/calvo-art-tattoo.webp" alt="Portada de Calvo ART Tattoo" width="100%"></a><br><b><a href="https://jgoncor-portafolio.vercel.app/#sitios">Calvo ART Tattoo</a></b><br><sub>Embudo con cotizador por pasos · En línea próximamente</sub></td>
+  </tr>
+</table>
+
 ## Lo que puedo construir para tu negocio
 
 Cada servicio se contrata por separado o como un sistema completo: la web, el embudo y la automatización trabajando juntos.
@@ -88,18 +108,6 @@ Cada servicio se contrata por separado o como un sistema completo: la web, el em
 | 🧩 | **Productos SaaS a medida** | Next.js, Supabase y Vercel: registro de usuarios, paneles, pagos y correos automáticos |
 | ⛓️ | **Web3 y blockchain** | Smart contracts en Solidity sobre BNB Smart Chain, dApps conectadas a wallets y pagos en USDT |
 | 🖥️ | **Infraestructura** | Servidores VPS, dominios, DNS, correo corporativo y hosting. Configurado, seguro y documentado |
-
-### Sitios y embudos para marcas
-
-- [**Herencia del Campo**](https://herenciadelcampo.com.co) · tienda de productos campesinos con pedidos por WhatsApp y canal mayorista
-- [**Tienda PNIT Técnica Solarte**](https://tienda.pnitecnicasolarte.com) · tienda de libros, cursos y eventos con cuenta de cliente
-- [**Hacer que sí se pueda 2027**](https://prosperidad.pnitecnicasolarte.com) · venta de evento virtual con pago en línea y hora local automática
-- [**Conexión al Cielo**](https://cac.pnitecnicasolarte.com) · landing de evento presencial con promoción 2x1 y enlaces de pago
-- [**Manejo del dolor**](https://dolor.pnitecnicasolarte.com) · página de venta de curso online con testimonios en video
-- [**Open Minded You**](https://openmindedyou.com) · plataforma de cursos con catálogo y contacto por WhatsApp
-- **Majestic Barber** · sitio y sistema de reservas para barbería con panel de agenda, equipo y métricas · [código](https://github.com/JGonCor/majestic-barber) · en línea próximamente
-- **Calvo ART Tattoo** · sitio embudo con cotizador por pasos (estilo, zona, tamaño y presupuesto) que lleva cada lead a WhatsApp, con panel visual de edición · en línea próximamente
-- [**Nelson Gonzalez Tattoo**](https://nelson-gonzalez-tatoo.vercel.app) · landing que lleva cada visita a WhatsApp, con panel visual de edición · [código](https://github.com/JGonCor/nelson_gonzalez_tatoo)
 
 ## Cómo trabajo
 
