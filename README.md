@@ -32,11 +32,11 @@ _Diciembre de 2026_
       <p><a href="https://licitaciones.nexuslottery.site"><b>Sitio</b></a> · <a href="https://github.com/JGonCor/licitaciones">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JGonCor/chatbot-ia"><img src="assets/proyectos/chatbot-ia.webp" alt="Panel de administración de Chatbot IA" width="100%"></a>
+      <a href="https://wa.me/573228432235?text=Hola%20Jos%C3%A9%2C%20vi%20tu%20Chatbot%20IA%20y%20quiero%20comprarlo%20para%20mi%20negocio."><img src="assets/proyectos/chatbot-ia.webp" alt="Panel de administración de Chatbot IA" width="100%"></a>
       <h3>Chatbot IA</h3>
       <p>Asistente de ventas para WhatsApp, web y WordPress. Responde solo con el catálogo del negocio y el equipo puede tomar el control.</p>
       <p><sub>Node.js · TypeScript · WhatsApp Cloud API · Docker</sub></p>
-      <p><a href="https://github.com/JGonCor/chatbot-ia"><b>Código</b></a></p>
+      <p><a href="https://wa.me/573228432235?text=Hola%20Jos%C3%A9%2C%20vi%20tu%20Chatbot%20IA%20y%20quiero%20comprarlo%20para%20mi%20negocio."><b>Comprar por WhatsApp</b></a></p>
     </td>
   </tr>
   <tr>
@@ -101,7 +101,7 @@ _Diciembre de 2026_
 | Lo que evito | Cómo lo resuelvo | Dónde verlo |
 |---|---|---|
 | Dos citas a la misma hora | PostgreSQL rechaza las reservas que se cruzan, aunque lleguen a la vez | [majestic-barber](https://github.com/JGonCor/majestic-barber/tree/main/supabase/migrations) |
-| Un bot que se deja manipular | Filtra cada mensaje, detecta intentos de cambiar sus instrucciones y se limita al catálogo | [chatbot-ia](https://github.com/JGonCor/chatbot-ia/blob/main/src/bot/guardrails.ts) |
+| Un bot que se deja manipular | Filtra cada mensaje, detecta intentos de cambiar sus instrucciones y se limita al catálogo | [Chatbot IA](https://jgoncor-portafolio.vercel.app/#chatbot-ia) |
 | Permisos de más sobre una wallet | Solo acepta contratos autorizados y aprueba el monto exacto de cada swap | [nexus-swap](https://github.com/JGonCor/nexus-swap/tree/main/src/lib) |
 | Datos a la vista de quien no debe | Permisos por fila (RLS), probados contra las migraciones reales | [sumercetv](https://github.com/sumercetv/sumercetv/tree/main/tests) |
 
